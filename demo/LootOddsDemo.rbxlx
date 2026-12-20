@@ -1,0 +1,563 @@
+<roblox version="4">
+<Item class="Workspace" referent="R1"><Properties><string name="Name">Workspace</string><bool name="StreamingEnabled">true</bool></Properties>
+<Item class="Folder" referent="R2"><Properties><string name="Name">Map</string></Properties>
+<Item class="Part" referent="R3"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">1280</token><Color3uint8 name="Color3uint8">4285507675</Color3uint8><Vector3 name="size"><X>200</X><Y>4</Y><Z>200</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-2</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="Part" referent="R4"><Properties><string name="Name">Path</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">816</token><Color3uint8 name="Color3uint8">4291412658</Color3uint8><Vector3 name="size"><X>14</X><Y>0.2</Y><Z>32</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.1</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="SpawnLocation" referent="R5"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">272</token><Color3uint8 name="Color3uint8">4287603656</Color3uint8><Vector3 name="size"><X>8</X><Y>0.4</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.3</Y><Z>14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><int name="Duration">0</int><bool name="Neutral">true</bool></Properties>
+</Item>
+<Item class="Model" referent="R6"><Properties><string name="Name">Crate</string></Properties>
+<Item class="Part" referent="R7"><Properties><string name="Name">Dais</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">272</token><Color3uint8 name="Color3uint8">4283060848</Color3uint8><Vector3 name="size"><X>12</X><Y>0.8</Y><Z>9</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.4</Y><Z>-6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="Part" referent="R8"><Properties><string name="Name">Body</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">528</token><Color3uint8 name="Color3uint8">4289294399</Color3uint8><Vector3 name="size"><X>6</X><Y>3</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>2.3</Y><Z>-6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+<Item class="ProximityPrompt" referent="R9"><Properties><string name="Name">OpenPrompt</string><string name="ActionText">Open</string><string name="ObjectText">Free crate</string><float name="HoldDuration">0</float><float name="MaxActivationDistance">9</float><bool name="RequiresLineOfSight">false</bool></Properties>
+</Item>
+</Item>
+<Item class="Part" referent="R10"><Properties><string name="Name">Lid</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">528</token><Color3uint8 name="Color3uint8">4287256105</Color3uint8><Vector3 name="size"><X>6.4</X><Y>0.9</Y><Z>4.4</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>4.25</Y><Z>-6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="Part" referent="R11"><Properties><string name="Name">BandLeft</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">1088</token><Color3uint8 name="Color3uint8">4292915264</Color3uint8><Vector3 name="size"><X>0.6</X><Y>3.1</Y><Z>4.2</Z></Vector3><CoordinateFrame name="CFrame"><X>-2</X><Y>2.3</Y><Z>-6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="Part" referent="R12"><Properties><string name="Name">BandRight</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">1088</token><Color3uint8 name="Color3uint8">4292915264</Color3uint8><Vector3 name="size"><X>0.6</X><Y>3.1</Y><Z>4.2</Z></Vector3><CoordinateFrame name="CFrame"><X>2</X><Y>2.3</Y><Z>-6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="Part" referent="R13"><Properties><string name="Name">Latch</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">1088</token><Color3uint8 name="Color3uint8">4292915264</Color3uint8><Vector3 name="size"><X>0.9</X><Y>1</Y><Z>0.3</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>3.2</Y><Z>-3.9</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+</Item>
+<Item class="Model" referent="R14"><Properties><string name="Name">LuckOrb</string></Properties>
+<Item class="Part" referent="R15"><Properties><string name="Name">Pillar</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">272</token><Color3uint8 name="Color3uint8">4283060848</Color3uint8><Vector3 name="size"><X>2.6</X><Y>3</Y><Z>2.6</Z></Vector3><CoordinateFrame name="CFrame"><X>-12</X><Y>1.5</Y><Z>-5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="Part" referent="R16"><Properties><string name="Name">Orb</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">288</token><Color3uint8 name="Color3uint8">4294953020</Color3uint8><Vector3 name="size"><X>2.4</X><Y>2.4</Y><Z>2.4</Z></Vector3><CoordinateFrame name="CFrame"><X>-12</X><Y>4.2</Y><Z>-5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">0</token></Properties>
+<Item class="ProximityPrompt" referent="R17"><Properties><string name="Name">LuckPrompt</string><string name="ActionText">Change luck</string><string name="ObjectText">Luck orb</string><float name="HoldDuration">0</float><float name="MaxActivationDistance">9</float><bool name="RequiresLineOfSight">false</bool></Properties>
+</Item>
+</Item>
+</Item>
+<Item class="Model" referent="R18"><Properties><string name="Name">Sign</string></Properties>
+<Item class="Part" referent="R19"><Properties><string name="Name">PostLeft</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">272</token><Color3uint8 name="Color3uint8">4283060848</Color3uint8><Vector3 name="size"><X>1</X><Y>14</Y><Z>1</Z></Vector3><CoordinateFrame name="CFrame"><X>-11</X><Y>7</Y><Z>-17.9</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="Part" referent="R20"><Properties><string name="Name">PostRight</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">272</token><Color3uint8 name="Color3uint8">4283060848</Color3uint8><Vector3 name="size"><X>1</X><Y>14</Y><Z>1</Z></Vector3><CoordinateFrame name="CFrame"><X>11</X><Y>7</Y><Z>-17.9</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+</Item>
+<Item class="Part" referent="R21"><Properties><string name="Name">Board</string><bool name="Anchored">true</bool><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="Material">272</token><Color3uint8 name="Color3uint8">4279769894</Color3uint8><Vector3 name="size"><X>26</X><Y>8</Y><Z>0.6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>11</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+<Item class="SurfaceGui" referent="R22"><Properties><string name="Name">Text</string><token name="Face">2</token><token name="SizingMode">1</token><float name="PixelsPerStud">40</float></Properties>
+<Item class="TextLabel" referent="R23"><Properties><string name="Name">Title</string><string name="Text">LootOdds</string><float name="BackgroundTransparency">1</float><bool name="TextScaled">true</bool><bool name="TextWrapped">true</bool><UDim2 name="Position"><XS>0.05</XS><XO>0</XO><YS>0.1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>0.9</XS><XO>0</XO><YS>0.45</YS><YO>0</YO></UDim2><Font name="FontFace"><Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family><Weight>700</Weight><Style>Normal</Style></Font><Color3 name="TextColor3"><R>1</R><G>0.784</G><B>0.235</B></Color3></Properties>
+</Item>
+<Item class="TextLabel" referent="R24"><Properties><string name="Name">Subtitle</string><string name="Text">The odds shown are the odds rolled</string><float name="BackgroundTransparency">1</float><bool name="TextScaled">true</bool><bool name="TextWrapped">true</bool><UDim2 name="Position"><XS>0.05</XS><XO>0</XO><YS>0.6</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>0.9</XS><XO>0</XO><YS>0.26</YS><YO>0</YO></UDim2><Font name="FontFace"><Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family><Weight>500</Weight><Style>Normal</Style></Font><Color3 name="TextColor3"><R>0.94</R><G>0.95</G><B>0.98</B></Color3></Properties>
+</Item>
+</Item>
+</Item>
+</Item>
+</Item>
+</Item>
+<Item class="Lighting" referent="R25"><Properties><string name="Name">Lighting</string><float name="Brightness">2</float><string name="TimeOfDay">14:00:00</string><bool name="GlobalShadows">true</bool><float name="EnvironmentDiffuseScale">1</float><float name="EnvironmentSpecularScale">1</float><Color3 name="Ambient"><R>0.27</R><G>0.27</G><B>0.27</B></Color3><Color3 name="OutdoorAmbient"><R>0.5</R><G>0.5</G><B>0.5</B></Color3></Properties>
+</Item>
+<Item class="MaterialService" referent="R26"><Properties><string name="Name">MaterialService</string><bool name="Use2022MaterialsXml">true</bool></Properties>
+</Item>
+<Item class="TextChatService" referent="R27"><Properties><string name="Name">TextChatService</string><token name="ChatVersion">1</token></Properties>
+</Item>
+<Item class="ReplicatedStorage" referent="R28"><Properties><string name="Name">ReplicatedStorage</string></Properties>
+<Item class="ModuleScript" referent="R29"><Properties><string name="Name">LootOdds</string><ProtectedString name="Source"><![CDATA[--!strict
+-- LootOdds: weighted loot tables whose displayed odds always match the real roll.
+
+local LootOdds = {}
+LootOdds.__index = LootOdds
+
+export type Entry = {
+	id: string,
+	weight: number,
+	rare: boolean?, -- affected by luck, and guaranteed by pity
+}
+
+export type Options = {
+	pityAfter: number?, -- after this many misses in a row, the next roll is rare
+	random: (() -> number)?, -- returns a number in [0, 1); defaults to math.random
+}
+
+export type State = {
+	luck: number?, -- multiplies the weight of rare entries; defaults to 1
+	misses: number?, -- rolls since the last rare; defaults to 0
+}
+
+export type Odds = {
+	id: string,
+	chance: number, -- 0 to 1
+	text: string, -- for example "2.5%"
+}
+
+type Fields = {
+	entries: { Entry },
+	pityAfter: number?,
+	random: () -> number,
+}
+
+export type LootTable = typeof(setmetatable({} :: Fields, LootOdds))
+
+local function isPositive(value: unknown): boolean
+	return type(value) == "number" and value > 0 and value < math.huge
+end
+
+-- Adds decimals until rounding is off by at most 1%, so a tiny chance never
+-- shows as "0%" and a near-certain one never shows as "100%".
+local function formatChance(chance: number): string
+	local percent = chance * 100
+	local tolerance = math.min(percent, 100 - percent) * 0.01
+	local text = ""
+	for decimals = 2, 10 do
+		text = string.format("%." .. decimals .. "f", percent)
+		if math.abs((tonumber(text) :: number) - percent) <= tolerance then
+			break
+		end
+	end
+	return (text:gsub("0+$", ""):gsub("%.$", "")) .. "%"
+end
+
+-- The single source of truth for both roll() and getOdds().
+local function getWeights(self: LootTable, state: State?): ({ number }, number)
+	local luck = if state and state.luck ~= nil then state.luck else 1
+	local misses = if state and state.misses ~= nil then state.misses else 0
+	assert(isPositive(luck), "luck must be a positive number")
+	assert(
+		type(misses) == "number" and misses >= 0 and misses < math.huge and misses % 1 == 0,
+		"misses must be a whole number, 0 or more"
+	)
+
+	local pityActive = self.pityAfter ~= nil and misses >= self.pityAfter
+	local weights: { number } = table.create(#self.entries)
+	local total = 0
+	for index, entry in self.entries do
+		local weight = entry.weight
+		if entry.rare then
+			weight *= luck
+		elseif pityActive then
+			weight = 0
+		end
+		weights[index] = weight
+		total += weight
+	end
+	assert(isPositive(total), "weights are too large or too small")
+	return weights, total
+end
+
+function LootOdds.new(entries: { Entry }, options: Options?): LootTable
+	assert(#entries > 0, "a loot table needs at least one entry")
+
+	local copy: { Entry } = table.create(#entries)
+	local seen: { [string]: boolean } = {}
+	local hasRare = false
+	for index, entry in entries do
+		assert(type(entry.id) == "string" and entry.id ~= "", "every entry needs an id")
+		assert(not seen[entry.id], `duplicate entry id "{entry.id}"`)
+		assert(isPositive(entry.weight), `weight of "{entry.id}" must be a positive number`)
+		seen[entry.id] = true
+		hasRare = hasRare or entry.rare == true
+		copy[index] = { id = entry.id, weight = entry.weight, rare = entry.rare == true }
+	end
+
+	local pityAfter = if options then options.pityAfter else nil
+	if pityAfter ~= nil then
+		assert(isPositive(pityAfter) and pityAfter % 1 == 0, "pityAfter must be a whole number, 1 or more")
+		assert(hasRare, "pityAfter needs at least one rare entry")
+	end
+
+	local random: () -> number = if options and options.random then options.random else function()
+		return math.random()
+	end
+	local fields: Fields = { entries = copy, pityAfter = pityAfter, random = random }
+	return setmetatable(fields, LootOdds)
+end
+
+-- Returns the winning id and the new miss count to save for the player.
+function LootOdds.roll(self: LootTable, state: State?): (string, number)
+	local weights, total = getWeights(self, state)
+	local pick = self.random() * total
+	local winner = 0
+	for index, weight in weights do
+		if weight > 0 then
+			winner = index -- floating-point leftovers fall to the last possible entry
+			if pick < weight then
+				break
+			end
+			pick -= weight
+		end
+	end
+
+	local entry = self.entries[winner]
+	local misses = if state and state.misses then state.misses else 0
+	return entry.id, if entry.rare then 0 else misses + 1
+end
+
+-- Returns every entry's chance on the next roll, in the order you listed them.
+function LootOdds.getOdds(self: LootTable, state: State?): { Odds }
+	local weights, total = getWeights(self, state)
+	local odds: { Odds } = table.create(#weights)
+	for index, weight in weights do
+		local chance = weight / total
+		odds[index] = { id = self.entries[index].id, chance = chance, text = formatChance(chance) }
+	end
+	return odds
+end
+
+return LootOdds
+]]></ProtectedString></Properties>
+</Item>
+<Item class="ModuleScript" referent="R30"><Properties><string name="Name">DemoConfig</string><ProtectedString name="Source"><![CDATA[--!strict
+-- Shared by the server (which rolls) and the client (which shows the odds).
+return {
+	ENTRIES = {
+		{ id = "Pebble", weight = 60 },
+		{ id = "Seashell", weight = 28 },
+		{ id = "Amethyst", weight = 10 },
+		{ id = "Dragon Egg", weight = 2, rare = true },
+	},
+	COLORS = {
+		["Pebble"] = Color3.fromRGB(176, 184, 196),
+		["Seashell"] = Color3.fromRGB(255, 173, 148),
+		["Amethyst"] = Color3.fromRGB(180, 120, 255),
+		["Dragon Egg"] = Color3.fromRGB(255, 200, 60),
+	} :: { [string]: Color3 },
+	RARE_NAME = "Dragon Egg",
+	PITY_AFTER = 19, -- 19 misses in a row, so the 20th open is guaranteed
+	LUCK_STEPS = { 1, 2, 5 },
+	OPEN_COOLDOWN = 0.5,
+}
+]]></ProtectedString></Properties>
+</Item>
+<Item class="Folder" referent="R31"><Properties><string name="Name">Remotes</string></Properties>
+<Item class="RemoteEvent" referent="R32"><Properties><string name="Name">CrateOpened</string></Properties>
+</Item>
+</Item>
+</Item>
+<Item class="ServerScriptService" referent="R33"><Properties><string name="Name">ServerScriptService</string></Properties>
+<Item class="Script" referent="R34"><Properties><string name="Name">Demo</string><ProtectedString name="Source"><![CDATA[--!strict
+-- Rolls the crate. Clients never choose a result; they only trigger the prompts.
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+
+local Config = require(ReplicatedStorage.DemoConfig)
+local LootOdds = require(ReplicatedStorage.LootOdds)
+
+local crateOpened = ReplicatedStorage.Remotes.CrateOpened
+local cratePrompt = Workspace.Map.Crate.Body.OpenPrompt
+local luckPrompt = Workspace.Map.LuckOrb.Orb.LuckPrompt
+
+local crate = LootOdds.new(Config.ENTRIES, { pityAfter = Config.PITY_AFTER })
+local lastOpened: { [Player]: number } = {}
+
+local function getNumber(player: Player, name: string, default: number): number
+	local value = player:GetAttribute(name)
+	return if type(value) == "number" then value else default
+end
+
+local function onPlayerAdded(player: Player)
+	player:SetAttribute("Luck", Config.LUCK_STEPS[1])
+	player:SetAttribute("Misses", 0) -- a real game would load this from its DataStore
+end
+
+cratePrompt.Triggered:Connect(function(player: Player)
+	local now = os.clock()
+	local last = lastOpened[player]
+	if last and now - last < Config.OPEN_COOLDOWN then
+		return
+	end
+	lastOpened[player] = now
+
+	local id, misses = crate:roll({
+		luck = getNumber(player, "Luck", 1),
+		misses = getNumber(player, "Misses", 0),
+	})
+	player:SetAttribute("Misses", misses)
+	crateOpened:FireClient(player, id)
+end)
+
+luckPrompt.Triggered:Connect(function(player: Player)
+	local index = table.find(Config.LUCK_STEPS, getNumber(player, "Luck", 1)) or 0
+	player:SetAttribute("Luck", Config.LUCK_STEPS[index % #Config.LUCK_STEPS + 1])
+end)
+
+Players.PlayerAdded:Connect(onPlayerAdded)
+for _, player in Players:GetPlayers() do
+	onPlayerAdded(player)
+end
+Players.PlayerRemoving:Connect(function(player: Player)
+	lastOpened[player] = nil
+end)
+]]></ProtectedString></Properties>
+</Item>
+</Item>
+<Item class="StarterPlayer" referent="R35"><Properties><string name="Name">StarterPlayer</string></Properties>
+<Item class="StarterPlayerScripts" referent="R36"><Properties><string name="Name">StarterPlayerScripts</string></Properties>
+<Item class="LocalScript" referent="R37"><Properties><string name="Name">DemoClient</string><ProtectedString name="Source"><![CDATA[--!strict
+-- Shows the live odds, the pity counter and each result.
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local StarterGui = game:GetService("StarterGui")
+local TweenService = game:GetService("TweenService")
+local Workspace = game:GetService("Workspace")
+
+local Config = require(ReplicatedStorage:WaitForChild("DemoConfig"))
+local LootOdds = require(ReplicatedStorage:WaitForChild("LootOdds"))
+
+local player = Players.LocalPlayer
+local crateOpened = ReplicatedStorage:WaitForChild("Remotes"):WaitForChild("CrateOpened") :: RemoteEvent
+local map = Workspace:WaitForChild("Map")
+local crateModel = map:WaitForChild("Crate")
+local body = crateModel:WaitForChild("Body") :: BasePart
+local lid = crateModel:WaitForChild("Lid") :: BasePart
+local orb = map:WaitForChild("LuckOrb"):WaitForChild("Orb") :: BasePart
+
+-- The same table the server rolls on, so the odds shown are the real ones.
+local crate = LootOdds.new(Config.ENTRIES, { pityAfter = Config.PITY_AFTER })
+
+local PANEL_COLOR = Color3.fromRGB(24, 27, 38)
+local TEXT_COLOR = Color3.fromRGB(240, 243, 250)
+local MUTED_COLOR = Color3.fromRGB(170, 178, 196)
+local FONT = Font.fromEnum(Enum.Font.GothamMedium)
+local FONT_BOLD = Font.fromEnum(Enum.Font.GothamBold)
+local POP = TweenInfo.new(0.25, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+local QUICK = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+local RESULT_SECONDS = 1.6
+
+local function addCorner(parent: GuiObject, radius: number)
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, radius)
+	corner.Parent = parent
+end
+
+local function addLabel(parent: Instance, text: string, size: number, color: Color3, font: Font): TextLabel
+	local label = Instance.new("TextLabel")
+	label.BackgroundTransparency = 1
+	label.FontFace = font
+	label.Text = text
+	label.TextColor3 = color
+	label.TextSize = size
+	label.TextXAlignment = Enum.TextXAlignment.Left
+	label.Size = UDim2.new(1, 0, 0, size + 8)
+	label.Parent = parent
+	return label
+end
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "LootOddsDemo"
+gui.ResetOnSpawn = false
+
+-- Odds panel ---------------------------------------------------------------
+local panel = Instance.new("Frame")
+panel.Name = "OddsPanel"
+panel.AnchorPoint = Vector2.new(1, 0)
+panel.Position = UDim2.new(1, -12, 0, 8)
+panel.Size = UDim2.fromOffset(320, 0)
+panel.AutomaticSize = Enum.AutomaticSize.Y
+panel.BackgroundColor3 = PANEL_COLOR
+panel.BackgroundTransparency = 0.1
+panel.Parent = gui
+addCorner(panel, 14)
+local panelScale = Instance.new("UIScale")
+panelScale.Parent = panel
+local padding = Instance.new("UIPadding")
+padding.PaddingTop = UDim.new(0, 12)
+padding.PaddingBottom = UDim.new(0, 14)
+padding.PaddingLeft = UDim.new(0, 16)
+padding.PaddingRight = UDim.new(0, 16)
+padding.Parent = panel
+local list = Instance.new("UIListLayout")
+list.Padding = UDim.new(0, 4)
+list.SortOrder = Enum.SortOrder.LayoutOrder
+list.Parent = panel
+
+local function addRow(order: number, name: string, chance: string, count: string, size: number, color: Color3?)
+	local row = Instance.new("Frame")
+	row.Name = name
+	row.BackgroundTransparency = 1
+	row.LayoutOrder = order
+	row.Size = UDim2.new(1, 0, 0, size + 8)
+	row.Parent = panel
+	if color then
+		local dot = Instance.new("Frame")
+		dot.AnchorPoint = Vector2.new(0, 0.5)
+		dot.BackgroundColor3 = color
+		dot.Position = UDim2.fromScale(0, 0.5)
+		dot.Size = UDim2.fromOffset(12, 12)
+		dot.Parent = row
+		addCorner(dot, 6)
+	end
+	local textColor = if color then TEXT_COLOR else MUTED_COLOR
+	local nameLabel = addLabel(row, name, size, textColor, FONT)
+	nameLabel.Position = UDim2.fromOffset(if color then 20 else 0, 0)
+	nameLabel.Size = UDim2.new(0.5, -20, 1, 0)
+	local chanceLabel = addLabel(row, chance, size, textColor, if color then FONT_BOLD else FONT)
+	chanceLabel.Position = UDim2.fromScale(0.45, 0)
+	chanceLabel.Size = UDim2.fromScale(0.3, 1)
+	chanceLabel.TextXAlignment = Enum.TextXAlignment.Right
+	local countLabel = addLabel(row, count, size, MUTED_COLOR, FONT)
+	countLabel.Position = UDim2.fromScale(0.75, 0)
+	countLabel.Size = UDim2.fromScale(0.25, 1)
+	countLabel.TextXAlignment = Enum.TextXAlignment.Right
+	return chanceLabel, countLabel
+end
+
+addLabel(panel, "Odds on your next open", 20, TEXT_COLOR, FONT_BOLD).LayoutOrder = 1
+addRow(2, "Item", "Chance", "You got", 14)
+
+local chanceLabels: { [string]: TextLabel } = {}
+local countLabels: { [string]: TextLabel } = {}
+local counts: { [string]: number } = {}
+for index, entry in Config.ENTRIES do
+	chanceLabels[entry.id], countLabels[entry.id] =
+		addRow(2 + index, entry.id, "", "0", 18, Config.COLORS[entry.id])
+	counts[entry.id] = 0
+end
+
+local pityLabel = addLabel(panel, "", 15, TEXT_COLOR, FONT)
+pityLabel.Name = "Pity"
+pityLabel.LayoutOrder = 50
+local bar = Instance.new("Frame")
+bar.Name = "PityBar"
+bar.BackgroundColor3 = Color3.fromRGB(52, 57, 76)
+bar.LayoutOrder = 51
+bar.Size = UDim2.new(1, 0, 0, 8)
+bar.Parent = panel
+addCorner(bar, 4)
+local fill = Instance.new("Frame")
+fill.BackgroundColor3 = Config.COLORS[Config.RARE_NAME]
+fill.Size = UDim2.fromScale(0, 1)
+fill.Parent = bar
+addCorner(fill, 4)
+
+-- Result message -----------------------------------------------------------
+local resultHolder = Instance.new("Frame")
+resultHolder.Name = "ResultHolder"
+resultHolder.AnchorPoint = Vector2.new(0.5, 0.5)
+resultHolder.BackgroundTransparency = 1
+resultHolder.Position = UDim2.fromScale(0.5, 0.8)
+resultHolder.Size = UDim2.fromOffset(280, 52)
+resultHolder.Parent = gui
+local resultHolderScale = Instance.new("UIScale")
+resultHolderScale.Parent = resultHolder
+local result = addLabel(resultHolder, "", 22, TEXT_COLOR, FONT_BOLD)
+result.Name = "Result"
+result.AnchorPoint = Vector2.new(0.5, 0.5)
+result.BackgroundColor3 = PANEL_COLOR
+result.BackgroundTransparency = 0.1
+result.Position = UDim2.fromScale(0.5, 0.5)
+result.Size = UDim2.fromScale(1, 1)
+result.TextXAlignment = Enum.TextXAlignment.Center
+result.Visible = false
+addCorner(result, 14)
+local resultStroke = Instance.new("UIStroke")
+resultStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+resultStroke.Thickness = 2
+resultStroke.Parent = result
+local resultScale = Instance.new("UIScale")
+resultScale.Parent = result
+
+-- Luck sign above the orb --------------------------------------------------
+local luckSign = Instance.new("BillboardGui")
+luckSign.Name = "LuckSign"
+luckSign.Adornee = orb
+luckSign.MaxDistance = 80
+luckSign.Size = UDim2.fromScale(6, 1.6)
+luckSign.StudsOffset = Vector3.new(0, 2.6, 0)
+luckSign.Parent = gui
+local luckLabel = addLabel(luckSign, "", 24, TEXT_COLOR, FONT_BOLD)
+luckLabel.Size = UDim2.fromScale(1, 1)
+luckLabel.TextScaled = true
+luckLabel.TextStrokeTransparency = 0.3
+luckLabel.TextXAlignment = Enum.TextXAlignment.Center
+
+-- Scale the interface with the screen --------------------------------------
+local function updateScale()
+	local camera = Workspace.CurrentCamera
+	if camera then
+		local viewport = camera.ViewportSize
+		local scale = math.clamp(math.min(viewport.X / 900, viewport.Y / 560), 0.72, 1.5)
+		panelScale.Scale = scale
+		resultHolderScale.Scale = scale
+	end
+end
+local viewportConnection: RBXScriptConnection?
+local function watchCamera()
+	if viewportConnection then
+		viewportConnection:Disconnect()
+	end
+	local camera = Workspace.CurrentCamera
+	viewportConnection = if camera
+		then camera:GetPropertyChangedSignal("ViewportSize"):Connect(updateScale)
+		else nil
+	updateScale()
+end
+Workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(watchCamera)
+watchCamera()
+
+-- State --------------------------------------------------------------------
+local function refresh()
+	local luck = (player:GetAttribute("Luck") or 1) :: number
+	local misses = (player:GetAttribute("Misses") or 0) :: number
+	for _, odds in crate:getOdds({ luck = luck, misses = misses }) do
+		chanceLabels[odds.id].Text = odds.text
+	end
+
+	local opensLeft = Config.PITY_AFTER - misses + 1
+	pityLabel.Text = if opensLeft <= 1
+		then `Next open is a guaranteed {Config.RARE_NAME}!`
+		else `{Config.RARE_NAME} guaranteed within {opensLeft} opens`
+	TweenService:Create(fill, QUICK, { Size = UDim2.fromScale(math.min(misses / Config.PITY_AFTER, 1), 1) }):Play()
+	luckLabel.Text = `Luck {luck}x`
+end
+player:GetAttributeChangedSignal("Luck"):Connect(refresh)
+player:GetAttributeChangedSignal("Misses"):Connect(refresh)
+refresh()
+
+-- Opening animation --------------------------------------------------------
+local lidClosed = lid.CFrame
+local hinge = lidClosed * CFrame.new(0, -lid.Size.Y / 2, -lid.Size.Z / 2)
+local lidOpen = hinge * CFrame.Angles(math.rad(-75), 0, 0) * hinge:ToObjectSpace(lidClosed)
+
+local reward = Instance.new("Part")
+reward.Name = "Reward"
+reward.Anchored = true
+reward.CanCollide = false
+reward.CanQuery = false
+reward.CanTouch = false
+reward.CastShadow = false
+reward.Material = Enum.Material.SmoothPlastic
+reward.Shape = Enum.PartType.Ball
+reward.Size = Vector3.one * 1.8
+reward.Transparency = 1
+reward.Parent = Workspace
+
+local latestOpen = 0
+crateOpened.OnClientEvent:Connect(function(id: string)
+	latestOpen += 1
+	local thisOpen = latestOpen
+
+	counts[id] += 1
+	countLabels[id].Text = tostring(counts[id])
+
+	local color = Config.COLORS[id]
+	result.Text = `You got: {id}`
+	result.Visible = true
+	resultStroke.Color = color
+	resultScale.Scale = 0.6
+	TweenService:Create(resultScale, POP, { Scale = 1 }):Play()
+
+	reward.Color = color
+	reward.Transparency = 0
+	reward.Position = body.Position
+	TweenService:Create(reward, POP, { Position = body.Position + Vector3.new(0, 5, 0) }):Play()
+	TweenService:Create(lid, QUICK, { CFrame = lidOpen }):Play()
+
+	task.delay(RESULT_SECONDS, function()
+		if thisOpen == latestOpen then -- a newer open keeps the crate open
+			result.Visible = false
+			reward.Transparency = 1
+			TweenService:Create(lid, QUICK, { CFrame = lidClosed }):Play()
+		end
+	end)
+end)
+
+gui.Parent = player:WaitForChild("PlayerGui")
+StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.PlayerList, false) -- the odds panel sits there
+]]></ProtectedString></Properties>
+</Item>
+</Item>
+</Item>
+</roblox>

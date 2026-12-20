@@ -38,6 +38,12 @@ Always roll on the server. Pass `getOdds` the same luck and misses as `roll`.
 For paid random items, also follow Roblox's current policy, including hiding
 them from players with `ArePaidRandomItemsRestricted`. This module doesn't do that for you.
 
+## Demo
+
+Open [`demo/LootOddsDemo.rbxlx`](demo/LootOddsDemo.rbxlx) in Studio and press Play. Open the free crate and
+change your luck at the orb to watch the odds and pity counter update.
+After editing the files in `demo/src` or `src`, rebuild it with `bash demo/build.sh`.
+
 ## Test
 
 In Studio, add `src/init.luau` and `tests/LootOdds.spec.luau` to ReplicatedStorage
